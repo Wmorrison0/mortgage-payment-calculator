@@ -5,13 +5,13 @@ An interactive mortgage payment calculator built with HTML, CSS, and JavaScript.
 ## 📸 Calculator Interface
 
 ### Fixed-Rate Mortgage View
-![Fixed-rate mortgage calculator](screenshots/fixed-rate-view.png)
+![Fixed-rate mortgage calculator](screenshots/fixed-rate-view.jpg)
 
 ### Adjustable-Rate Mortgage View
-![Adjustable-rate mortgage calculator](screenshots/arm-view.png)
+![Adjustable-rate mortgage calculator](screenshots/arm-view.jpg)
 
 ### Amortization Schedule
-![Amortization schedule](screenshots/amortization-schedule.png)
+![Amortization schedule](screenshots/amortization-schedule.jpg)
 
 ## Key Features
 
